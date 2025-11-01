@@ -1,0 +1,72 @@
+# Set default behavior to automatically normalize line endings
+* text=auto
+
+# Force LF line endings for text files
+*.py text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar.gz binary
+*.jar binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+*.svg binary
+
+# Python
+*.py linguist-detectable=true
+*.pyw linguist-detectable=true
+
+# JavaScript/TypeScript
+*.js linguist-detectable=true
+*.jsx linguist-detectable=true
+*.ts linguist-detectable=true
+*.tsx linguist-detectable=true
+
+# Markdown
+*.md linguist-detectable=true
+
+# Docker
+Dockerfile linguist-detectable=true
+*.dockerfile linguist-detectable=true
+docker-compose.yml linguist-detectable=true
+
+# Configuration files
+*.yml linguist-detectable=true
+*.yaml linguist-detectable=true
+*.json linguist-detectable=true
+*.toml linguist-detectable=true
+*.ini linguist-detectable=true
+*.conf linguist-detectable=true
+
+# Exclude from diff
+*.lock -diff
+package-lock.json -diff
+yarn.lock -diff
+
+# Generated files
+*.min.js -diff
+*.min.css -diff
+build/ -diff
+dist/ -diff
+
